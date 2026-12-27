@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M33,27h42c3.31,0 6,2.69 6,6v42c0,3.31 -2.69,6 -6,6h-42c-3.31,0 -6,-2.69 -6,-6v-42c0,-3.31 2.69,-6 6,-6z" />
+    <!-- Subtle inner highlight tile (center cell) -->
+    <path
+        android:fillColor="#DBEAFE"
+        android:pathData="M46,46h16v16h-16z" />
+    <!-- Outer frame & 3x3 Sudoku dividers -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#1E3A8A"
+        android:strokeWidth="2.6"
+        android:pathData="M45,27v54M63,27v54M27,45h54M27,63h54" />
+    <!-- Geometric accent dot in center cell & corner cells representing clues -->
+    <path
+        android:fillColor="#2563EB"
+        android:pathData="M54,50a4,4 0 1,1 0,8a4,4 0 1,1 0,-8z" />
+    <path
+        android:fillColor="#1E293B"
+        android:pathData="M36,33a3,3 0 1,1 0,6a3,3 0 1,1 0,-6zM72,33a3,3 0 1,1 0,6a3,3 0 1,1 0,-6zM36,69a3,3 0 1,1 0,6a3,3 0 1,1 0,-6z" />
+</vector>
